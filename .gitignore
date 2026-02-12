@@ -1,0 +1,18 @@
+# Build
+.gradle/
+build/
+**/build/
+**/bin/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# OS
+.DS_Store
+
+# Logs
+*.log
